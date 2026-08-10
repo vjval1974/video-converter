@@ -1,0 +1,10 @@
+node_modules
+out/
+dist-electron/
+test-results/
+*.mp4
+*.MP4
+*.webm
+*.mp3
+*.gif
+tmp-*
